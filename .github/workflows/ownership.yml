@@ -8,7 +8,7 @@ on:
       - '.github/tests/test_ownership.py'
       - '.github/workflows/ownership.yml'
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - '4D Plugin API/**'
       - '.github/tests/ownership_host.mm'
